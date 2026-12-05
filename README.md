@@ -1,3 +1,15 @@
+  01001001  01001110  01010000  01010101  01010100
+       \        |         |         |        /
+        \       |         |         |       /
+         +---------------------------------+
+         |  assumptions + context + bias  |
+         +---------------------------------+
+                          |
+                          v
+                    "the truth?"
+
+                 data is never neutral.
+
 # Hi, I'm Janina 👋
 
 **Data Consultant · Analytics · Data Science · Data Visualization**
